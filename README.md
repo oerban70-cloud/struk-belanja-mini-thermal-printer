@@ -5,7 +5,7 @@ menambah item, tekan # untuk mencetak struk di printer termal 58mm.
 Total belanja tampil di LCD 16x2, dan struk tercetak rapi lengkap dengan
 nama warung, daftar item, dan total.
 
-Video: link menyusul setelah upload
+Video: https://www.youtube.com/shorts/kmJdFdIJ6Pk
 
 ## Yang dibutuhkan
 
